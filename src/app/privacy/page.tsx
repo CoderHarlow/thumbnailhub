@@ -16,7 +16,7 @@ export default function PrivacyPolicyPage() {
           href="/"
           className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/50 px-4 py-2 text-xs font-semibold text-slate-700 backdrop-blur-md transition hover:bg-white dark:border-slate-800 dark:bg-slate-900/50 dark:text-slate-300 dark:hover:bg-slate-800"
         >
-          ← Back to OmniTube
+          ← Back to OmniUKit
         </Link>
 
         <article className="mt-8 rounded-3xl border border-slate-200 bg-white/60 p-8 shadow-xl backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/60 sm:p-10">
@@ -33,7 +33,7 @@ export default function PrivacyPolicyPage() {
                 1. Overview
               </h2>
               <p className="mt-2">
-                Welcome to <strong>OmniTube</strong>. We respect your privacy and are committed to protecting any information generated during your use of our creator utilities, including our thumbnail downloader, MP3/MP4 conversion tool, tag extractor, title optimizer, and performance inspector.
+                Welcome to <strong>OmniUKit</strong>. We respect your privacy and are committed to protecting any information generated during your use of our creator utilities, including our thumbnail downloader, MP3/MP4 conversion tool, tag extractor, title optimizer, and performance inspector.
               </p>
             </section>
 
@@ -42,7 +42,7 @@ export default function PrivacyPolicyPage() {
                 2. Data Collection & Processing
               </h2>
               <p className="mt-2">
-                OmniTube is designed to operate with minimal data collection:
+                OmniUKit is designed to operate with minimal data collection:
               </p>
               <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-500 dark:text-slate-400">
                 <li>
@@ -52,7 +52,7 @@ export default function PrivacyPolicyPage() {
                   <strong>Local Storage:</strong> Temporary preferences (such as support modal interactions) are stored locally in your browser.
                 </li>
                 <li>
-                  <strong>No Account Required:</strong> OmniTube does not require user accounts, logins, or password creation.
+                  <strong>No Account Required:</strong> OmniUKit does not require user accounts, logins, or password creation.
                 </li>
               </ul>
             </section>
@@ -62,7 +62,7 @@ export default function PrivacyPolicyPage() {
                 3. Third-Party Services & APIs
               </h2>
               <p className="mt-2">
-                OmniTube interacts with official APIs and public endpoints (such as YouTube API Services) to fetch publicly available metadata. By using these tools, you agree to adhere to standard YouTube Terms of Service and Google Privacy Policies.
+                OmniUKit interacts with official APIs and public endpoints (such as YouTube API Services) to fetch publicly available metadata. By using these tools, you agree to adhere to standard YouTube Terms of Service and Google Privacy Policies.
               </p>
             </section>
 
@@ -80,7 +80,7 @@ export default function PrivacyPolicyPage() {
                 5. Contact & Support
               </h2>
               <p className="mt-2">
-                If you have questions regarding this Privacy Policy or OmniTube&apos;s practices, feel free to reach out via email:
+                If you have questions regarding this Privacy Policy or OmniUKit&apos;s practices, feel free to reach out via email:
               </p>
               <a
                 href={`mailto:${EMAIL}`}

@@ -77,7 +77,7 @@ export default function HomePage() {
       <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col items-center px-6 pb-16 pt-8 sm:pt-12">
         <div className="flex flex-col items-center text-center">
           <h1 className="animate-fade-up font-display text-4xl font-semibold tracking-tight sm:text-5xl">
-            YouTube Suite
+            OmniUKit
             <br />
             <span className="text-coral-500">
               {activeTab === "media" && "MP3/MP4 Downloader"}
